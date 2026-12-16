@@ -1,24 +1,68 @@
+# Hi, I'm Vandana Lodhiyal
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/vandana-lodhiyal-47a425425) 
+### Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vandanalodhiyal-oss&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=vandanalodhiyal-oss&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vandanalodhiyal-oss&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vandanalodhiyal-oss&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=vandanalodhiyal-oss&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Passionate about transforming raw data into
+meaningful insights through data analysis,
+visualisation, and business intelligence.
 
 ---
-[![](https://komarev.com/ghpvc/?username=vandanalodhiyal-oss&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About Me
+
+- Aspiring Data Analyst
+- Interested in Data Analytics and Business Intelligence
+- Building hands-on data analytics projects
+- Exploring SQL, Python and Power BI
+
+---
+
+## Technical Skills
+
+**Programming & Analysis**
+- Python
+- SQL
+- Pandas
+- NumPy
+
+**Data Visualisation**
+- Power BI
+- Matplotlib
+- Seaborn
+
+**Other Tools**
+- Microsoft Excel
+- Git & GitHub
+
+---
+
+## Featured Projects
+
+### Bank Transaction Analysis
+Python and PostgreSQL based data analysis.
+
+[View Project](https://github.com/vandanalodhiyal-oss)
+
+### Hospital Management SQL
+Hospital database and analytical SQL queries.
+
+[View Project](https://github.com/vandanalodhiyal-oss/hospital-management-sql-project)
+
+### SaaS Customer Churn Analysis
+Customer churn analysis using Python.
+
+[View Project](https://github.com/vandanalodhiyal-oss)
+
+### Library Management Dashboard
+Data analysis using SQL and Power BI.
+
+[View Project](https://github.com/vandanalodhiyal-oss/library-management-dashboard-PowerBI-SQL)
+
+---
+
+## GitHub Profile
+
+Explore my repositories to see my
+Data Analytics projects and learning journey.
+
+[View All Projects](https://github.com/vandanalodhiyal-oss?tab=repositories)
