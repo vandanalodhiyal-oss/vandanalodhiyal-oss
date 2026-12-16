@@ -1,68 +1,69 @@
+<div align="center">
+
 # Hi, I'm Vandana Lodhiyal
 
-### Aspiring Data Analyst | Python | SQL | Power BI | Excel
+### Aspiring Data Analyst
 
-Passionate about transforming raw data into
-meaningful insights through data analysis,
-visualisation, and business intelligence.
+**Python | SQL | Power BI | Excel**
+
+Turning Data into Meaningful Insights
+
+</div>
 
 ---
 
 ## About Me
 
-- Aspiring Data Analyst
-- Interested in Data Analytics and Business Intelligence
-- Building hands-on data analytics projects
-- Exploring SQL, Python and Power BI
+I am an aspiring Data Analyst with a passion
+for exploring data, identifying patterns,
+and transforming raw information into
+meaningful insights.
+
+I am continuously improving my analytical
+and technical skills through hands-on learning.
 
 ---
 
 ## Technical Skills
 
-**Programming & Analysis**
+### Data Analysis
 - Python
 - SQL
+- Microsoft Excel
 - Pandas
 - NumPy
 
-**Data Visualisation**
+### Data Visualisation
 - Power BI
 - Matplotlib
 - Seaborn
 
-**Other Tools**
-- Microsoft Excel
-- Git & GitHub
+### Tools
+- Git
+- GitHub
+- Jupyter Notebook
 
 ---
 
-## Featured Projects
+## Currently Learning
 
-### Bank Transaction Analysis
-Python and PostgreSQL based data analysis.
-
-[View Project](https://github.com/vandanalodhiyal-oss)
-
-### Hospital Management SQL
-Hospital database and analytical SQL queries.
-
-[View Project](https://github.com/vandanalodhiyal-oss/hospital-management-sql-project)
-
-### SaaS Customer Churn Analysis
-Customer churn analysis using Python.
-
-[View Project](https://github.com/vandanalodhiyal-oss)
-
-### Library Management Dashboard
-Data analysis using SQL and Power BI.
-
-[View Project](https://github.com/vandanalodhiyal-oss/library-management-dashboard-PowerBI-SQL)
+- Advanced SQL
+- Python for Data Analysis
+- Data Visualisation
+- Business Analytics
 
 ---
 
-## GitHub Profile
+## My Goal
 
-Explore my repositories to see my
-Data Analytics projects and learning journey.
+To become a skilled Data Analyst who can
+solve real-world business problems through
+data-driven insights.
 
-[View All Projects](https://github.com/vandanalodhiyal-oss?tab=repositories)
+---
+
+<div align="center">
+
+### Thanks for Visiting My Profile!
+
+</div>
