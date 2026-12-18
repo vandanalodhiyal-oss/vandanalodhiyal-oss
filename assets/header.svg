@@ -1,0 +1,63 @@
+<svg width="840" height="210" viewBox="0 0 840 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vandana Lodhiyal — Aspiring Data Analyst">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="840" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111822"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(715 70) rotate(135) scale(210 140)">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="areaGrad" x1="0" y1="45" x2="0" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect x="0.5" y="0.5" width="839" height="209" rx="12" fill="url(#bgGrad)" stroke="#30363D" stroke-width="1"/>
+  <rect x="1" y="1" width="838" height="208" rx="11.5" fill="url(#blueGlow)"/>
+
+  <!-- Left Typography Block -->
+  <rect x="48" y="44" width="36" height="3" rx="1.5" fill="#58A6FF"/>
+
+  <text x="48" y="68" fill="#58A6FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="2.4">DATA ANALYTICS PORTFOLIO</text>
+
+  <text x="48" y="114" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.6">Vandana Lodhiyal</text>
+
+  <text x="48" y="144" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500">Aspiring Data Analyst</text>
+
+  <text x="48" y="176" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Python <tspan fill="#58A6FF"> · </tspan> SQL <tspan fill="#58A6FF"> · </tspan> Excel <tspan fill="#58A6FF"> · </tspan> Power BI</text>
+
+  <!-- Right Minimalist Data Trend Graphic -->
+  <g opacity="0.95">
+    <!-- Subtle Grid -->
+    <line x1="530" y1="54" x2="792" y2="54" stroke="#21262D" stroke-width="1"/>
+    <line x1="530" y1="88" x2="792" y2="88" stroke="#21262D" stroke-width="1"/>
+    <line x1="530" y1="122" x2="792" y2="122" stroke="#21262D" stroke-width="1"/>
+    <line x1="530" y1="156" x2="792" y2="156" stroke="#21262D" stroke-width="1"/>
+
+    <line x1="556" y1="42" x2="556" y2="164" stroke="#21262D" stroke-width="1"/>
+    <line x1="628" y1="42" x2="628" y2="164" stroke="#21262D" stroke-width="1"/>
+    <line x1="700" y1="42" x2="700" y2="164" stroke="#21262D" stroke-width="1"/>
+    <line x1="772" y1="42" x2="772" y2="164" stroke="#21262D" stroke-width="1"/>
+
+    <!-- Area Under Curve -->
+    <path d="M540 148 C572 146, 594 120, 628 114 C662 108, 682 84, 716 86 C742 88, 760 58, 784 52 L784 156 L540 156 Z" fill="url(#areaGrad)"/>
+
+    <!-- Trend Line -->
+    <path d="M540 148 C572 146, 594 120, 628 114 C662 108, 682 84, 716 86 C742 88, 760 58, 784 52" stroke="#58A6FF" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+
+    <!-- Data Nodes -->
+    <circle cx="540" cy="148" r="3.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2"/>
+    <circle cx="628" cy="114" r="3.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2"/>
+    <circle cx="716" cy="86" r="3.5" fill="#0D1117" stroke="#58A6FF" stroke-width="2"/>
+
+    <!-- Peak Node with Minimal Pulse -->
+    <circle cx="784" cy="52" r="5" fill="none" stroke="#58A6FF" stroke-width="1.4" opacity="0.7">
+      <animate attributeName="r" values="5;14;5" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.7;0;0.7" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="784" cy="52" r="4" fill="#58A6FF"/>
+  </g>
+</svg>
